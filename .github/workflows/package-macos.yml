@@ -1,0 +1,29 @@
+name: Package Vayxo for macOS
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            platform: arm64
+            javafx: mac-aarch64
+          - runner: macos-15-intel
+            platform: x64
+            javafx: mac
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - run: bash packaging/package-macos.sh ${{ matrix.platform }} ${{ matrix.javafx }}
+      - name: Upload verified installer to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v1.6.10 dist/vayxo-client-launcher-1.6.10-macos-${{ matrix.platform }}.dmg dist/SHA256-macos-${{ matrix.platform }}.txt

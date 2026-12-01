@@ -1,0 +1,6 @@
+19e3444a3fb02486aac909a38a7d3eb2a6a3932142e792dbb0528a30125af4ce net/veloclient/launcher/gamejars/1.21.1.jar https://vayxo-client-mc-1-21-1.vercel.app/vayxo-client-1.6.6+1.21.1.jar
+ed87eed5f827460fc4984eff9f7e21252bbc84e85a34b6c2c7cafe754d35327d net/veloclient/launcher/gamejars/1.21.10.jar https://vayxo-client-mc-1-21-10.vercel.app/vayxo-client-1.6.6+1.21.10.jar
+d5ff2c22b1e9cac6aa34a8538231515bc0f392cc8af365c8d1b5be43ad33a970 net/veloclient/launcher/gamejars/1.21.11.jar https://vayxo-client-downloads.vercel.app/vayxo-client-1.6.6+1.21.11.jar
+d64c9a66fa76955a49914babfec9768a5236e96810719e1589b5f14c3e81e413 net/veloclient/launcher/gamejars/26.1.jar https://vayxo-client-mc-26-1.vercel.app/vayxo-client-1.6.6+26.1.jar
+69075472af3e86c770d11fcce24bdf4540cc56402dc57512e6bd901acc0a5e22 net/veloclient/launcher/gamejars/26.2.jar https://vayxo-client-mc-26-2.vercel.app/vayxo-client-1.6.6+26.2.jar
+390443c88d0d30623d985587cd98a2b157e89c2e72935a3ee943bf99a8d93b0e net/veloclient/launcher/gamejars/26.3.jar https://vayxo-client-mc-26-3.vercel.app/vayxo-client-1.6.6+26.3.jar
